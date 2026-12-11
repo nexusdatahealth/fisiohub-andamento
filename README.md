@@ -4,7 +4,7 @@ Este repositório é **público** e guarda só o `status.json`, lido pela págin
 
 ## Como atualizar
 Edite `status.json`:
-- `atualizado`: data da posição, no formato AAAA-MM-DD.
+- `atualizado`: data e hora da posição, no formato AAAA-MM-DDTHH:MM (horário de Brasília), por exemplo `2026-12-11T19:57`. Aparece na página como "Última atualização".
 - `done`: cada etapa concluída vira `true`. Os nomes são os `id` das etapas na página.
 - `blocked`: etapas bloqueadas, por exemplo `{"f2r": true}`. Deixe `{}` se não houver.
 
